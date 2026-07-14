@@ -1,5 +1,6 @@
 import axios from 'axios'
 import React, { useState } from 'react'
+import NavBar from './NavBar'
 
 const AddTeam = () => {
     const [input, changeInput] = useState(
@@ -37,7 +38,7 @@ const AddTeam = () => {
     }
     return (
         <div>
-
+<NavBar/>
             <div className="container mt-4 mb-4">
                 <div className="row">
                     <div className="col col-12 text-center">
