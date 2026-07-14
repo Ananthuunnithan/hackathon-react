@@ -1,5 +1,6 @@
 import axios from 'axios'
 import React, { useEffect, useState } from 'react'
+import NavBar from './NavBar'
 
 const ViewTeam = () => {
     const[data,changeData]=useState([])
@@ -20,7 +21,7 @@ const ViewTeam = () => {
     )
     return (
         <div>
-
+<NavBar/>
             <table className="table text-center table-bordered custom-table border-dark">
                 <thead className="table-dark">
                     <tr>
